@@ -1,0 +1,6 @@
+[     819ms] [WARNING] args.category AND args.action are required in event() @ https://intervu-fe.vercel.app/assets/index-BY0fq93w.js:633
+[    1413ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://intervu-fe.vercel.app/login:0
+[   15730ms] [WARNING] args.category AND args.action are required in event() @ https://intervu-fe.vercel.app/assets/index-BY0fq93w.js:633
+[   24828ms] [LOG] [SignalR] Notification hub connected @ https://intervu-fe.vercel.app/assets/index-BY0fq93w.js:633
+[   83167ms] [LOG] [SignalR] Notification hub disconnected @ https://intervu-fe.vercel.app/assets/index-BY0fq93w.js:633
+[   83903ms] [LOG] [SignalR] Notification hub connected @ https://intervu-fe.vercel.app/assets/index-BY0fq93w.js:633

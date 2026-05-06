@@ -1,0 +1,201 @@
+- generic [ref=e76]:
+  - navigation:
+    - generic [ref=e78]:
+      - link "INTERVU" [ref=e79] [cursor=pointer]:
+        - /url: /candidate
+        - img "INTERVU" [ref=e80]
+      - generic [ref=e81]:
+        - link "Home" [ref=e82] [cursor=pointer]:
+          - /url: /candidate
+        - link "Find Coaches" [ref=e83] [cursor=pointer]:
+          - /url: /coaches
+        - button "My Journey" [ref=e85] [cursor=pointer]:
+          - text: My Journey
+          - img [ref=e86]
+        - button "Practice" [ref=e89] [cursor=pointer]:
+          - text: Practice
+          - img [ref=e90]
+      - generic [ref=e92]:
+        - button "99+" [ref=e94] [cursor=pointer]:
+          - img [ref=e95]
+          - generic: 99+
+        - button "Alice Park" [ref=e98] [cursor=pointer]:
+          - img "Alice Park" [ref=e100]
+  - main [ref=e101]:
+    - generic [ref=e103]:
+      - generic [ref=e104]:
+        - heading "Ready to crush it, Alice?" [level=1] [ref=e105]
+        - paragraph [ref=e106]: Your personalized roadmap is optimized. Start your first session and begin climbing toward your dream offer.
+      - list [ref=e107]:
+        - listitem "Launch Interviews" [ref=e108] [cursor=pointer]:
+          - img [ref=e111]
+          - generic [ref=e115]:
+            - heading "Interviews" [level=3] [ref=e116]
+            - paragraph [ref=e117]: Manage your upcoming coaching sessions and review feedback from past interviews.
+          - generic [ref=e118]:
+            - text: Launch
+            - img [ref=e119]
+        - listitem "Launch Smart Matching" [ref=e121] [cursor=pointer]:
+          - img [ref=e124]
+          - generic [ref=e128]:
+            - heading "Smart Matching" [level=3] [ref=e129]
+            - paragraph [ref=e130]: Our neural engine finds the perfect coach for your specific role and company target.
+          - generic [ref=e131]:
+            - text: Launch
+            - img [ref=e132]
+        - listitem "Launch Question Bank" [ref=e134] [cursor=pointer]:
+          - img [ref=e137]
+          - generic [ref=e140]:
+            - heading "Question Bank" [level=3] [ref=e141]
+            - paragraph [ref=e142]: Hand-picked technical and behavioral questions from top companies like Google, Meta & Netflix.
+          - generic [ref=e143]:
+            - text: Launch
+            - img [ref=e144]
+        - listitem "Launch Roadmap" [ref=e146] [cursor=pointer]:
+          - img [ref=e149]
+          - generic [ref=e152]:
+            - heading "Roadmap" [level=3] [ref=e153]
+            - paragraph [ref=e154]: Track your journey from first practice to the final offer. Personalized learning steps.
+          - generic [ref=e155]:
+            - text: Launch
+            - img [ref=e156]
+        - listitem "Launch Browse Coaches" [ref=e158] [cursor=pointer]:
+          - img [ref=e161]
+          - generic [ref=e165]:
+            - heading "Browse Coaches" [level=3] [ref=e166]
+            - paragraph [ref=e167]: Explore our elite network of FAANG mentors and industry experts.
+          - generic [ref=e168]:
+            - text: Launch
+            - img [ref=e169]
+        - listitem "Launch My Profile" [ref=e171] [cursor=pointer]:
+          - img [ref=e174]
+          - generic [ref=e178]:
+            - heading "My Profile" [level=3] [ref=e179]
+            - paragraph [ref=e180]: Update your experience, preferences, and career goals to get better matches.
+          - generic [ref=e181]:
+            - text: Launch
+            - img [ref=e182]
+      - generic [ref=e184]:
+        - generic [ref=e185]:
+          - generic [ref=e186]:
+            - generic [ref=e187]:
+              - generic [ref=e188]:
+                - img [ref=e189]
+                - text: Top coaches on INTERVU
+              - generic [ref=e195]: Available now
+            - heading "Book a session with Senior Engineers from FAANG" [level=2] [ref=e197]:
+              - text: Book a session with
+              - emphasis [ref=e198]: Senior Engineers
+              - text: from FAANG
+            - generic [ref=e199]:
+              - generic [ref=e200]:
+                - img [ref=e202]
+                - generic [ref=e207]:
+                  - generic [ref=e208]: Active coaches
+                  - generic [ref=e209]: 450+ Mentors
+              - generic [ref=e210]:
+                - img [ref=e212]
+                - generic [ref=e215]:
+                  - generic [ref=e216]: Success rate
+                  - generic [ref=e217]: 92% Hired
+            - link "Find My Coach" [ref=e218] [cursor=pointer]:
+              - /url: /coaches
+              - text: Find My Coach
+              - img [ref=e220]
+          - generic [ref=e224]:
+            - generic [ref=e226]:
+              - generic:
+                - generic:
+                  - img
+            - generic [ref=e228]:
+              - generic:
+                - generic:
+                  - img
+            - generic [ref=e230]:
+              - generic:
+                - generic:
+                  - img
+            - generic [ref=e232]:
+              - generic:
+                - generic:
+                  - img
+            - generic [ref=e234]:
+              - generic:
+                - generic:
+                  - img
+        - generic [ref=e235]: Loading spotlight coaches…
+      - generic [ref=e238]:
+        - heading "Schedule" [level=3] [ref=e239]:
+          - img [ref=e241]
+          - text: Schedule
+        - progressbar [ref=e244]:
+          - img [ref=e245]
+      - generic [ref=e263]:
+        - generic [ref=e265]:
+          - heading "Question of the day" [level=3] [ref=e266]:
+            - img [ref=e268]
+            - text: Question of the day
+          - progressbar [ref=e271]:
+            - img [ref=e272]
+        - generic [ref=e275]:
+          - heading "Your focus" [level=3] [ref=e276]:
+            - img [ref=e278]
+            - text: Your focus
+          - paragraph [ref=e280]: Skills on your profile — refine them in profile settings, then use Smart match or browse coaches filtered by skill.
+          - paragraph [ref=e281]: Add skills to your profile for better coach matching.
+          - generic [ref=e282]:
+            - link "Edit profile" [ref=e283] [cursor=pointer]:
+              - /url: /candidate/profile
+            - link "Open roadmap" [ref=e284] [cursor=pointer]:
+              - /url: /roadmap
+            - link "Browse coaches" [ref=e285] [cursor=pointer]:
+              - /url: /coaches
+  - contentinfo [ref=e286]:
+    - generic [ref=e287]:
+      - generic [ref=e288]:
+        - generic [ref=e289]:
+          - img "INTERVU" [ref=e292]
+          - paragraph [ref=e293]: Redefining technical interview preparation through AI and expert human guidance.
+          - generic [ref=e294]:
+            - link [ref=e295] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e296]
+            - link [ref=e299] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e300]
+            - link [ref=e302] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e303]
+        - generic [ref=e307]:
+          - paragraph [ref=e308]: Product
+          - generic [ref=e309]:
+            - link "Find a Coach" [ref=e310] [cursor=pointer]:
+              - /url: /home
+            - link "Question Bank" [ref=e311] [cursor=pointer]:
+              - /url: /questions
+            - link "Roadmap" [ref=e312] [cursor=pointer]:
+              - /url: /roadmap
+        - generic [ref=e313]:
+          - paragraph [ref=e314]: Company
+          - generic [ref=e315]:
+            - link "About Us" [ref=e316] [cursor=pointer]:
+              - /url: "#"
+            - link "Contact" [ref=e317] [cursor=pointer]:
+              - /url: "#"
+            - link "Privacy Policy" [ref=e318] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e319]:
+          - paragraph [ref=e320]: Contact
+          - generic [ref=e321]:
+            - generic [ref=e322]:
+              - img [ref=e323]
+              - paragraph [ref=e326]: Da Nang, Vietnam
+            - generic [ref=e327]:
+              - img [ref=e328]
+              - paragraph [ref=e330]: +84 123 456 789
+            - generic [ref=e331]:
+              - img [ref=e332]
+              - paragraph [ref=e335]: contact@intervu.vn
+      - generic [ref=e336]:
+        - paragraph [ref=e337]: © 2026 Intervu. All rights reserved.
+        - paragraph [ref=e338]: Made by experts for future leaders.

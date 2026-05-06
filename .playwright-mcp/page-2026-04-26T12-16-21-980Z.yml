@@ -1,0 +1,262 @@
+- generic [ref=e1]:
+  - generic [ref=e47]:
+    - navigation:
+      - generic [ref=e49]:
+        - link [ref=e604] [cursor=pointer]:
+          - /url: /home
+          - generic [ref=e51]: V
+          - generic [ref=e52]:
+            - heading [level=1] [ref=e605]: INTERVU
+            - text: PLATFORM
+        - generic [ref=e54]:
+          - link [ref=e606] [cursor=pointer]:
+            - /url: /home
+            - text: Find Coaches
+          - button [ref=e607] [cursor=pointer]:
+            - text: My Journey
+            - img [ref=e58]
+          - button [ref=e608] [cursor=pointer]:
+            - text: Practice
+            - img [ref=e62]
+        - generic [ref=e64]:
+          - button [ref=e609] [cursor=pointer]:
+            - img [ref=e67]
+            - generic: "37"
+          - button [ref=e610] [cursor=pointer]:
+            - img [ref=e611]
+    - main [ref=e73]:
+      - main [ref=e408]:
+        - generic [ref=e409]:
+          - img [ref=e612]
+          - generic [ref=e412]:
+            - heading [level=1] [ref=e613]: Bob Charlton
+            - paragraph [ref=e414]:
+              - text: Senior Interviewer @
+              - strong [ref=e415]:
+                - generic [ref=e416]:
+                  - img [ref=e614]
+                  - text: Google
+            - generic [ref=e418]:
+              - generic [ref=e419]:
+                - generic [ref=e420]: 8+
+                - generic [ref=e421]: Years Exp
+              - generic [ref=e422]:
+                - generic [ref=e423]: 4.7 ★
+                - generic [ref=e424]: Candidate Rating
+              - generic [ref=e425]:
+                - generic [ref=e426]: "29"
+                - generic [ref=e427]: Ratings
+            - generic [ref=e428]:
+              - heading [level=3] [ref=e615]: About
+              - paragraph [ref=e430]: Creator of FastAPI, Typer, SQLModel, Asyncer. Building FastAPI Cloud. Senior Backend engineer at Google, Meta. Have experiences in coaching 200+ candidates.
+        - generic [ref=e431]:
+          - generic [ref=e432]:
+            - generic [ref=e433]:
+              - heading [level=2] [ref=e616]: Expertise & Experience
+              - heading [level=4] [ref=e617]: Core Skills
+              - generic [ref=e436]:
+                - generic [ref=e437] [cursor=pointer]:
+                  - img [ref=e618]
+                  - text: SQL
+                - generic [ref=e439] [cursor=pointer]:
+                  - img [ref=e619]
+                  - text: System Design
+                - generic [ref=e441] [cursor=pointer]:
+                  - img [ref=e620]
+                  - text: Microservices
+                - generic [ref=e443] [cursor=pointer]:
+                  - img [ref=e621]
+                  - text: Docker
+                - generic [ref=e445] [cursor=pointer]:
+                  - img [ref=e622]
+                  - text: C#
+              - heading [level=4] [ref=e623]: Working Experience
+              - paragraph [ref=e449]: No companies listed.
+              - heading [level=4] [ref=e624]: Domain (Industries)
+              - generic [ref=e451]:
+                - generic [ref=e452] [cursor=pointer]:
+                  - img [ref=e453]
+                  - text: EdTech
+                - generic [ref=e456] [cursor=pointer]:
+                  - img [ref=e457]
+                  - text: SaaS
+              - heading [level=4] [ref=e625]: Certifications
+              - paragraph [ref=e462]: No certifications listed.
+            - generic [ref=e463]:
+              - heading [level=2] [ref=e626]: Interview Services Provided
+              - generic [ref=e465]:
+                - generic [ref=e466] [cursor=pointer]:
+                  - generic [ref=e467]:
+                    - img [ref=e469]
+                    - generic [ref=e473]: 2,000 ₫
+                  - heading [level=4] [ref=e627]: Mock Interview
+                  - generic [ref=e475]:
+                    - generic [ref=e476]:
+                      - img [ref=e477]
+                      - text: 90 min
+                    - generic [ref=e480]:
+                      - img [ref=e481]
+                      - text: One-on-one
+                  - generic [ref=e484]:
+                    - text: Select Service
+                    - img [ref=e485]
+                - generic [ref=e487] [cursor=pointer]:
+                  - generic [ref=e488]:
+                    - img [ref=e490]
+                    - generic [ref=e494]: 0 ₫
+                  - heading [level=4] [ref=e628]: CV Interview
+                  - generic [ref=e496]:
+                    - generic [ref=e497]:
+                      - img [ref=e498]
+                      - text: 30 min
+                    - generic [ref=e501]:
+                      - img [ref=e502]
+                      - text: One-on-one
+                  - generic [ref=e505]:
+                    - text: Select Service
+                    - img [ref=e506]
+                - generic [ref=e508] [cursor=pointer]:
+                  - generic [ref=e509]:
+                    - img [ref=e511]
+                    - generic [ref=e515]: 5,000 ₫
+                  - heading [level=4] [ref=e629]: System Design Architecture
+                  - generic [ref=e517]:
+                    - generic [ref=e518]:
+                      - img [ref=e519]
+                      - text: 90 min
+                    - generic [ref=e522]:
+                      - img [ref=e523]
+                      - text: One-on-one
+                  - generic [ref=e526]:
+                    - text: Select Service
+                    - img [ref=e527]
+                - generic [ref=e529] [cursor=pointer]:
+                  - generic [ref=e530]:
+                    - img [ref=e532]
+                    - generic [ref=e536]: 2,000 ₫
+                  - heading [level=4] [ref=e630]: Technical Interview
+                  - generic [ref=e538]:
+                    - generic [ref=e539]:
+                      - img [ref=e540]
+                      - text: 60 min
+                    - generic [ref=e543]:
+                      - img [ref=e544]
+                      - text: One-on-one
+                  - generic [ref=e547]:
+                    - text: Select Service
+                    - img [ref=e548]
+                - generic [ref=e550] [cursor=pointer]:
+                  - generic [ref=e551]:
+                    - img [ref=e553]
+                    - generic [ref=e557]: 2,000 ₫
+                  - heading [level=4] [ref=e631]: Soft Skills Interview
+                  - generic [ref=e559]:
+                    - generic [ref=e560]:
+                      - img [ref=e561]
+                      - text: 60 min
+                    - generic [ref=e564]:
+                      - img [ref=e565]
+                      - text: One-on-one
+                  - generic [ref=e568]:
+                    - text: Select Service
+                    - img [ref=e569]
+          - complementary [ref=e571]:
+            - generic [ref=e572]:
+              - generic [ref=e573]: Limited Slots
+              - heading [level=5] [ref=e632]: Availability
+              - heading [level=2] [ref=e633]: Open for Bookings
+              - paragraph [ref=e576]: Next Available Dates
+              - generic [ref=e577]:
+                - generic [ref=e578]: Tomorrow
+                - generic [ref=e579]: Tuesday
+                - generic [ref=e580]: Wednesday
+                - generic [ref=e581]: Friday
+              - list [ref=e582]:
+                - listitem [ref=e583]:
+                  - img [ref=e585]
+                  - text: 1:1 Live Mock Session
+                - listitem [ref=e587]:
+                  - img [ref=e589]
+                  - text: Personalized Feedback Report
+              - button [ref=e634] [cursor=pointer]:
+                - text: Book Available Slot
+                - img [ref=e592]
+              - button [ref=e635] [cursor=pointer]:
+                - img [ref=e595]
+                - text: JD Multi-Round Booking
+              - paragraph [ref=e598]: Fully refundable if cancelled 24h prior
+            - generic [ref=e599]:
+              - heading [level=5] [ref=e636]: Coach Match Index
+              - paragraph [ref=e603]: Based on your background analysis.
+    - contentinfo [ref=e151]:
+      - paragraph [ref=e153]: © 2026 Intervu. All rights reserved.
+  - dialog [ref=e639]:
+    - generic [ref=e640]:
+      - button [ref=e641] [cursor=pointer]:
+        - img [ref=e642]
+      - generic [ref=e644]: Single-Focus Interview
+      - paragraph [ref=e645]: Select a Date & Time
+      - paragraph [ref=e646]: CV Interview - 30 min
+    - generic [ref=e738]:
+      - generic [ref=e739]:
+        - generic [ref=e740]:
+          - generic [ref=e741]:
+            - button [ref=e742] [cursor=pointer]:
+              - img [ref=e743]
+            - paragraph [ref=e745]: April 2026
+            - button [ref=e746] [cursor=pointer]:
+              - img [ref=e747]
+          - generic [ref=e749]:
+            - paragraph [ref=e750]: MON
+            - paragraph [ref=e751]: TUE
+            - paragraph [ref=e752]: WED
+            - paragraph [ref=e753]: THU
+            - paragraph [ref=e754]: FRI
+            - paragraph [ref=e755]: SAT
+            - paragraph [ref=e756]: SUN
+          - generic [ref=e757]:
+            - generic [ref=e760]: "1"
+            - generic [ref=e761]: "2"
+            - generic [ref=e762]: "3"
+            - generic [ref=e763]: "4"
+            - generic [ref=e764]: "5"
+            - generic [ref=e765]: "6"
+            - generic [ref=e766]: "7"
+            - generic [ref=e767]: "8"
+            - generic [ref=e768]: "9"
+            - generic [ref=e769]: "10"
+            - generic [ref=e770]: "11"
+            - generic [ref=e771]: "12"
+            - generic [ref=e772]: "13"
+            - generic [ref=e773]: "14"
+            - generic [ref=e774]: "15"
+            - generic [ref=e775]: "16"
+            - generic [ref=e776]: "17"
+            - generic [ref=e777]: "18"
+            - generic [ref=e778]: "19"
+            - generic [ref=e779]: "20"
+            - generic [ref=e780]: "21"
+            - generic [ref=e781]: "22"
+            - generic [ref=e782]: "23"
+            - generic [ref=e783]: "24"
+            - generic [ref=e784]: "25"
+            - generic [ref=e785]: "26"
+            - generic [ref=e786] [cursor=pointer]: "27"
+            - generic [ref=e788] [cursor=pointer]: "28"
+            - generic [ref=e790] [cursor=pointer]: "29"
+            - generic [ref=e792]: "30"
+        - generic [ref=e796]:
+          - paragraph [ref=e797]: Time zone
+          - generic [ref=e798]:
+            - img [ref=e799]
+            - paragraph [ref=e801]: Asia/Saigon
+      - paragraph [ref=e804]: Select a date to see available times
+    - generic [ref=e651]:
+      - button "Back" [ref=e805] [cursor=pointer]:
+        - img [ref=e807]
+        - text: Back
+      - generic [ref=e654]:
+        - generic [ref=e733]:
+          - generic [ref=e734]: Total Price
+          - generic [ref=e735]: 0 VND
+        - button "Confirm & Pay" [disabled]

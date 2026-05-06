@@ -1,0 +1,2 @@
+[     725ms] [WARNING] args.category AND args.action are required in event() @ https://intervu-fe.vercel.app/assets/index-BY0fq93w.js:633
+[    1415ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://intervu-fe.vercel.app/login:0

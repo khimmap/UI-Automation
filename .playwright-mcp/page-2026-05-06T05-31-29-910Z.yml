@@ -1,0 +1,11 @@
+- dialog "Session Expired" [ref=e4]:
+  - generic [ref=e7]:
+    - img [ref=e10]
+    - heading "Session Expired" [level=2] [ref=e14]
+  - paragraph [ref=e16]:
+    - text: Your session has expired for security reasons. You will be automatically redirected to the login page in
+    - generic [ref=e17]: "5"
+    - text: seconds.
+  - button "Back to Login Now" [ref=e19] [cursor=pointer]:
+    - img [ref=e21]
+    - text: Back to Login Now

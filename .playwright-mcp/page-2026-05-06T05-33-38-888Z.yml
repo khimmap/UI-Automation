@@ -1,0 +1,316 @@
+- generic [ref=e1]:
+  - generic [ref=e867]:
+    - navigation:
+      - generic [ref=e869]:
+        - link [ref=e1142] [cursor=pointer]:
+          - /url: /candidate
+          - img [ref=e1143]
+        - generic [ref=e872]:
+          - link [ref=e1144] [cursor=pointer]:
+            - /url: /candidate
+            - text: Home
+          - link [ref=e1145] [cursor=pointer]:
+            - /url: /coaches
+            - text: Find Coaches
+          - button [ref=e1146] [cursor=pointer]:
+            - text: My Journey
+            - img [ref=e877]
+          - button [ref=e1147] [cursor=pointer]:
+            - text: Practice
+            - img [ref=e881]
+        - generic [ref=e883]:
+          - button [ref=e1148] [cursor=pointer]:
+            - img [ref=e886]
+            - generic: 99+
+          - button [ref=e1149] [cursor=pointer]:
+            - img [ref=e1150]
+    - main [ref=e892]:
+      - main [ref=e895]:
+        - generic [ref=e896]:
+          - img [ref=e1151]
+          - generic [ref=e899]:
+            - heading [level=1] [ref=e1152]: Bob Charlton
+            - paragraph [ref=e901]:
+              - text: Senior Interviewer @
+              - strong [ref=e902]:
+                - generic [ref=e903]:
+                  - img [ref=e1153]
+                  - text: Google
+            - generic [ref=e905]:
+              - generic [ref=e906]:
+                - generic [ref=e907]: 8+
+                - generic [ref=e908]: Years Exp
+              - generic [ref=e909]:
+                - generic [ref=e910]: 4.5 ★
+                - generic [ref=e911]: Candidate Rating
+              - generic [ref=e912]:
+                - generic [ref=e913]: "40"
+                - generic [ref=e914]: Ratings
+            - generic [ref=e915]:
+              - heading [level=3] [ref=e1154]: About
+              - paragraph [ref=e917]:
+                - text: With over a decade of experience at the forefront of backend engineering, I am the creator and lead maintainer of several industry-standard Python frameworks, including FastAPI, Typer, SQLModel, and Asyncer. My career has been defined by building high-performance, scalable systems at global tech giants like Google and Meta, where I refined my expertise in distributed architectures and developer ex...
+                - button [ref=e1155] [cursor=pointer]: View More
+        - generic [ref=e919]:
+          - generic [ref=e920]:
+            - generic [ref=e921]:
+              - heading [level=2] [ref=e1156]: Expertise & Experience
+              - heading [level=4] [ref=e1157]: Core Skills
+              - generic [ref=e924]:
+                - generic [ref=e925] [cursor=pointer]:
+                  - img [ref=e1158]
+                  - text: SQL
+                - generic [ref=e927] [cursor=pointer]:
+                  - img [ref=e1159]
+                  - text: System Design
+                - generic [ref=e929] [cursor=pointer]:
+                  - img [ref=e1160]
+                  - text: Microservices
+                - generic [ref=e931] [cursor=pointer]:
+                  - img [ref=e1161]
+                  - text: Docker
+                - generic [ref=e933] [cursor=pointer]:
+                  - img [ref=e1162]
+                  - text: C#
+              - heading [level=4] [ref=e1163]: Working Experience
+              - paragraph [ref=e937]: No companies listed.
+              - heading [level=4] [ref=e1164]: Domain (Industries)
+              - generic [ref=e939]:
+                - generic [ref=e940] [cursor=pointer]:
+                  - img [ref=e941]
+                  - text: E-commerce
+                - generic [ref=e944] [cursor=pointer]:
+                  - img [ref=e945]
+                  - text: EdTech
+                - generic [ref=e948] [cursor=pointer]:
+                  - img [ref=e949]
+                  - text: SaaS
+              - heading [level=4] [ref=e1165]: Certifications
+              - paragraph [ref=e954]: No certifications listed.
+            - generic [ref=e955]:
+              - heading [level=2] [ref=e1166]: Interview Services Provided
+              - generic [ref=e957]:
+                - generic [ref=e958] [cursor=pointer]:
+                  - generic [ref=e959]:
+                    - img [ref=e961]
+                    - generic [ref=e964]: 200.000 ₫
+                  - heading [level=4] [ref=e1167]: Mock Interview
+                  - generic [ref=e966]:
+                    - generic [ref=e967]:
+                      - img [ref=e968]
+                      - text: 90 min
+                    - generic [ref=e971]:
+                      - img [ref=e972]
+                      - text: One-on-one
+                  - generic [ref=e975]:
+                    - text: Select Service
+                    - img [ref=e976]
+                - generic [ref=e978] [cursor=pointer]:
+                  - generic [ref=e979]:
+                    - img [ref=e981]
+                    - generic [ref=e984]: 200.000 ₫
+                  - heading [level=4] [ref=e1168]: System Design Architecture
+                  - generic [ref=e986]:
+                    - generic [ref=e987]:
+                      - img [ref=e988]
+                      - text: 90 min
+                    - generic [ref=e991]:
+                      - img [ref=e992]
+                      - text: One-on-one
+                  - generic [ref=e995]:
+                    - text: Select Service
+                    - img [ref=e996]
+                - generic [ref=e998] [cursor=pointer]:
+                  - generic [ref=e999]:
+                    - img [ref=e1001]
+                    - generic [ref=e1004]: 170.000 ₫
+                  - heading [level=4] [ref=e1169]: Technical Interview
+                  - generic [ref=e1006]:
+                    - generic [ref=e1007]:
+                      - img [ref=e1008]
+                      - text: 60 min
+                    - generic [ref=e1011]:
+                      - img [ref=e1012]
+                      - text: One-on-one
+                  - generic [ref=e1015]:
+                    - text: Select Service
+                    - img [ref=e1016]
+                - generic [ref=e1018] [cursor=pointer]:
+                  - generic [ref=e1019]:
+                    - img [ref=e1021]
+                    - generic [ref=e1024]: 0 ₫
+                  - heading [level=4] [ref=e1170]: CV Review
+                  - generic [ref=e1026]:
+                    - generic [ref=e1027]:
+                      - img [ref=e1028]
+                      - text: 30 min
+                    - generic [ref=e1031]:
+                      - img [ref=e1032]
+                      - text: One-on-one
+                  - generic [ref=e1035]:
+                    - text: Select Service
+                    - img [ref=e1036]
+                - generic [ref=e1038] [cursor=pointer]:
+                  - generic [ref=e1039]:
+                    - img [ref=e1041]
+                    - generic [ref=e1044]: 0 ₫
+                  - heading [level=4] [ref=e1171]: Soft Skills Interview
+                  - generic [ref=e1046]:
+                    - generic [ref=e1047]:
+                      - img [ref=e1048]
+                      - text: 60 min
+                    - generic [ref=e1051]:
+                      - img [ref=e1052]
+                      - text: One-on-one
+                  - generic [ref=e1055]:
+                    - text: Select Service
+                    - img [ref=e1056]
+          - complementary [ref=e1058]:
+            - generic [ref=e1059]:
+              - generic [ref=e1060]: Limited Slots
+              - heading [level=5] [ref=e1172]: Availability
+              - heading [level=2] [ref=e1173]: Open for Bookings
+              - paragraph [ref=e1063]: Next Available Dates
+              - generic [ref=e1064]:
+                - generic [ref=e1065]: Today
+                - generic [ref=e1066]: Tomorrow
+                - generic [ref=e1067]: Friday
+                - generic [ref=e1068]: Tuesday
+              - list [ref=e1069]:
+                - listitem [ref=e1070]:
+                  - img [ref=e1072]
+                  - text: 1:1 Live Mock Session
+                - listitem [ref=e1074]:
+                  - img [ref=e1076]
+                  - text: Personalized Feedback Report
+              - generic [ref=e1078]:
+                - button [ref=e1174] [cursor=pointer]:
+                  - text: Book Available Slot
+                  - img [ref=e1081]
+                - button [ref=e1175] [cursor=pointer]:
+                  - img [ref=e1085]
+                  - text: JD Multi-Round Booking
+              - paragraph [ref=e1088]: Fully refundable if cancelled 24h prior
+    - contentinfo [ref=e1089]:
+      - generic [ref=e1090]:
+        - generic [ref=e1091]:
+          - generic [ref=e1092]:
+            - img [ref=e1176]
+            - paragraph [ref=e1096]: Redefining technical interview preparation through AI and expert human guidance.
+            - generic [ref=e1097]:
+              - link [ref=e1098] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e1099]
+              - link [ref=e1102] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e1103]
+              - link [ref=e1105] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e1106]
+          - generic [ref=e1110]:
+            - paragraph [ref=e1111]: Product
+            - generic [ref=e1112]:
+              - link [ref=e1177] [cursor=pointer]:
+                - /url: /home
+                - text: Find a Coach
+              - link [ref=e1178] [cursor=pointer]:
+                - /url: /questions
+                - text: Question Bank
+              - link [ref=e1179] [cursor=pointer]:
+                - /url: /roadmap
+                - text: Roadmap
+          - generic [ref=e1116]:
+            - paragraph [ref=e1117]: Company
+            - generic [ref=e1118]:
+              - link [ref=e1180] [cursor=pointer]:
+                - /url: "#"
+                - text: About Us
+              - link [ref=e1181] [cursor=pointer]:
+                - /url: "#"
+                - text: Contact
+              - link [ref=e1182] [cursor=pointer]:
+                - /url: "#"
+                - text: Privacy Policy
+          - generic [ref=e1122]:
+            - paragraph [ref=e1123]: Contact
+            - generic [ref=e1124]:
+              - generic [ref=e1125]:
+                - img [ref=e1126]
+                - paragraph [ref=e1129]: Da Nang, Vietnam
+              - generic [ref=e1130]:
+                - img [ref=e1131]
+                - paragraph [ref=e1133]: +84 123 456 789
+              - generic [ref=e1134]:
+                - img [ref=e1135]
+                - paragraph [ref=e1138]: contact@intervu.vn
+        - generic [ref=e1139]:
+          - paragraph [ref=e1140]: © 2026 Intervu. All rights reserved.
+          - paragraph [ref=e1141]: Made by experts for future leaders.
+  - dialog [ref=e1185]:
+    - generic [ref=e1186]:
+      - button [ref=e1187] [cursor=pointer]:
+        - img [ref=e1188]
+      - generic [ref=e1190]: Single-Focus Interview
+      - paragraph [ref=e1191]: Select a Service
+      - paragraph [ref=e1192]: Choose your interview type to see available time slots.
+    - generic [ref=e1195]:
+      - generic [ref=e1196] [cursor=pointer]:
+        - img [ref=e1198]
+        - generic [ref=e1200]:
+          - paragraph [ref=e1201]:
+            - text: Mock Interview
+            - generic [ref=e1203]: CODING
+          - generic [ref=e1204]:
+            - generic [ref=e1205]:
+              - img [ref=e1206]
+              - text: 90 min
+            - generic [ref=e1210]: Technical Focus
+        - paragraph [ref=e1211]: 200.000 ₫
+      - generic [ref=e1212] [cursor=pointer]:
+        - img [ref=e1214]
+        - generic [ref=e1216]:
+          - paragraph [ref=e1217]:
+            - text: System Design Architecture
+            - generic [ref=e1219]: CODING
+          - generic [ref=e1220]:
+            - generic [ref=e1221]:
+              - img [ref=e1222]
+              - text: 90 min
+            - generic [ref=e1226]: Technical Focus
+        - paragraph [ref=e1227]: 200.000 ₫
+      - generic [ref=e1228] [cursor=pointer]:
+        - img [ref=e1230]
+        - generic [ref=e1232]:
+          - paragraph [ref=e1233]:
+            - text: Technical Interview
+            - generic [ref=e1235]: CODING
+          - generic [ref=e1236]:
+            - generic [ref=e1237]:
+              - img [ref=e1238]
+              - text: 60 min
+            - generic [ref=e1242]: Technical Focus
+        - paragraph [ref=e1243]: 170.000 ₫
+      - generic [ref=e1244] [cursor=pointer]:
+        - img [ref=e1246]
+        - generic [ref=e1248]:
+          - paragraph [ref=e1249]: CV Review
+          - generic [ref=e1250]:
+            - generic [ref=e1251]:
+              - img [ref=e1252]
+              - text: 30 min
+            - generic [ref=e1256]: Standard Prep
+        - paragraph [ref=e1257]: 0 ₫
+      - generic [ref=e1258] [cursor=pointer]:
+        - img [ref=e1260]
+        - generic [ref=e1263]:
+          - paragraph [ref=e1264]: Soft Skills Interview
+          - generic [ref=e1265]:
+            - generic [ref=e1266]:
+              - img [ref=e1267]
+              - text: 60 min
+            - generic [ref=e1271]: Standard Prep
+        - paragraph [ref=e1272]: 0 ₫
+    - generic [ref=e1273]:
+      - button "Cancel" [ref=e1275] [cursor=pointer]
+      - generic [ref=e1276]:
+        - button "Next Step" [disabled]

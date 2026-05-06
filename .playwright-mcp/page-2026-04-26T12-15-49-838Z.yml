@@ -1,0 +1,85 @@
+- generic [ref=e47]:
+  - navigation:
+    - generic [ref=e49]:
+      - link "V INTERVU PLATFORM" [ref=e50] [cursor=pointer]:
+        - /url: /home
+        - generic [ref=e51]: V
+        - generic [ref=e52]:
+          - heading "INTERVU" [level=1] [ref=e53]
+          - text: PLATFORM
+      - generic [ref=e54]:
+        - link "Find Coaches" [ref=e55] [cursor=pointer]:
+          - /url: /home
+        - button "My Journey" [ref=e57] [cursor=pointer]:
+          - text: My Journey
+          - img [ref=e58]
+        - button "Practice" [ref=e61] [cursor=pointer]:
+          - text: Practice
+          - img [ref=e62]
+      - generic [ref=e64]:
+        - button "37" [ref=e66] [cursor=pointer]:
+          - img [ref=e67]
+          - generic: "37"
+        - button "Alice Park" [ref=e70] [cursor=pointer]:
+          - img "Alice Park" [ref=e72]
+  - main [ref=e73]:
+    - generic [ref=e75]:
+      - generic [ref=e78]:
+        - heading "Welcome, Alice" [level=1] [ref=e79]
+        - paragraph [ref=e80]: Expert coaching, mock interviews, and more
+        - paragraph [ref=e81]: Connect with an expert in your field to practice mock interviews, review your resume, or create a study plan.
+        - button "Find your coach" [ref=e82] [cursor=pointer]:
+          - generic [ref=e83]: Find your coach
+          - img [ref=e84]
+        - generic [ref=e86]:
+          - generic [ref=e87]:
+            - img [ref=e88]
+            - img [ref=e90]
+            - img [ref=e92]
+            - img [ref=e94]
+            - img [ref=e96]
+          - generic [ref=e98]: 4.8 rating from over 2,400 reviews
+      - generic [ref=e110]:
+        - heading "Browse all coaches" [level=2] [ref=e112]
+        - generic [ref=e113]:
+          - generic [ref=e116]:
+            - generic [ref=e117]:
+              - generic: Company
+              - generic [ref=e118]:
+                - combobox [ref=e119] [cursor=pointer]
+                - textbox
+                - img
+                - group:
+                  - generic: Company
+            - generic [ref=e120]:
+              - generic: Domain/Industry
+              - generic [ref=e121]:
+                - combobox [ref=e122] [cursor=pointer]
+                - textbox
+                - img
+                - group:
+                  - generic: Domain/Industry
+            - button "More Filters" [ref=e123] [cursor=pointer]:
+              - img [ref=e124]
+              - text: More Filters
+            - generic [ref=e126]:
+              - generic [ref=e128]:
+                - img [ref=e130]
+                - textbox "Search..." [ref=e133]
+                - group
+              - button "Search" [ref=e134] [cursor=pointer]
+              - button [disabled]:
+                - img
+          - button "AI POWERED New Launch Smart AI Match Get paired based on your profile." [ref=e136] [cursor=pointer]:
+            - generic [ref=e137]:
+              - generic [ref=e138]:
+                - generic [ref=e139]: AI POWERED
+                - generic [ref=e140]: New
+              - generic [ref=e141]: Launch Smart AI Match
+              - generic [ref=e142]: Get paired based on your profile.
+            - img [ref=e144]
+        - generic [ref=e146]:
+          - img [ref=e147]
+          - paragraph [ref=e150]: No coaches found matching your criteria.
+  - contentinfo [ref=e151]:
+    - paragraph [ref=e153]: © 2026 Intervu. All rights reserved.

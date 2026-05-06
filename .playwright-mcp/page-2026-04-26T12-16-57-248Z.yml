@@ -1,0 +1,248 @@
+- generic [ref=e46]:
+  - generic [ref=e864]:
+    - navigation:
+      - generic [ref=e866]:
+        - link "V INTERVU PLATFORM" [ref=e867] [cursor=pointer]:
+          - /url: /home
+          - generic [ref=e868]: V
+          - generic [ref=e869]:
+            - heading "INTERVU" [level=1] [ref=e870]
+            - text: PLATFORM
+        - generic [ref=e871]:
+          - link "Find Coaches" [ref=e872] [cursor=pointer]:
+            - /url: /home
+          - button "My Journey" [ref=e874] [cursor=pointer]:
+            - text: My Journey
+            - img [ref=e875]
+          - button "Practice" [ref=e878] [cursor=pointer]:
+            - text: Practice
+            - img [ref=e879]
+        - generic [ref=e881]:
+          - button "38" [ref=e883] [cursor=pointer]:
+            - img [ref=e884]
+            - generic: "38"
+          - button "Alice Park" [ref=e887] [cursor=pointer]:
+            - img "Alice Park" [ref=e889]
+    - main [ref=e890]:
+      - generic [ref=e892]:
+        - generic [ref=e893]:
+          - heading "Your Bookings" [level=5] [ref=e894]
+          - paragraph [ref=e895]: Track your bookings to coaches.
+        - generic [ref=e896]:
+          - generic [ref=e897]:
+            - generic: Type
+            - generic [ref=e898]:
+              - combobox "Type" [ref=e899] [cursor=pointer]
+              - textbox
+              - img
+              - group:
+                - generic: Type
+          - generic [ref=e900]:
+            - generic: Status
+            - generic [ref=e901]:
+              - combobox "Status" [ref=e902] [cursor=pointer]
+              - textbox
+              - img
+              - group:
+                - generic: Status
+        - table [ref=e904]:
+          - rowgroup [ref=e905]:
+            - row "Coach Type Type Amount Status Created" [ref=e906]:
+              - columnheader "Coach" [ref=e907]
+              - columnheader "Type" [ref=e908]
+              - columnheader "Type" [ref=e909]
+              - columnheader "Amount" [ref=e910]
+              - columnheader "Status" [ref=e911]
+              - columnheader "Created" [ref=e912]
+              - columnheader [ref=e913]
+          - rowgroup [ref=e914]:
+            - row "Bob Charlton Single Interview CV Interview 0 ₫ Accepted 26 Apr 2026, 19:16 View request" [ref=e915] [cursor=pointer]:
+              - cell "Bob Charlton" [ref=e916]:
+                - paragraph [ref=e917]: Bob Charlton
+              - cell "Single Interview" [ref=e918]:
+                - generic [ref=e920]: Single Interview
+              - cell "CV Interview" [ref=e921]:
+                - paragraph [ref=e922]: CV Interview
+              - cell "0 ₫" [ref=e923]:
+                - paragraph [ref=e924]: 0 ₫
+              - cell "Accepted" [ref=e925]:
+                - generic [ref=e927]: Accepted
+              - cell "26 Apr 2026, 19:16" [ref=e928]:
+                - paragraph [ref=e929]: 26 Apr 2026, 19:16
+              - cell "View request" [ref=e930]:
+                - button "View request" [ref=e932]:
+                  - img [ref=e933]
+            - row "Bob Charlton Single Interview CV Interview 0 ₫ Accepted 26 Apr 2026, 18:20 View request" [ref=e935] [cursor=pointer]:
+              - cell "Bob Charlton" [ref=e936]:
+                - paragraph [ref=e937]: Bob Charlton
+              - cell "Single Interview" [ref=e938]:
+                - generic [ref=e940]: Single Interview
+              - cell "CV Interview" [ref=e941]:
+                - paragraph [ref=e942]: CV Interview
+              - cell "0 ₫" [ref=e943]:
+                - paragraph [ref=e944]: 0 ₫
+              - cell "Accepted" [ref=e945]:
+                - generic [ref=e947]: Accepted
+              - cell "26 Apr 2026, 18:20" [ref=e948]:
+                - paragraph [ref=e949]: 26 Apr 2026, 18:20
+              - cell "View request" [ref=e950]:
+                - button "View request" [ref=e952]:
+                  - img [ref=e953]
+            - row "Bob Charlton Single Interview CV Interview 0 ₫ Accepted 26 Apr 2026, 16:21 View request" [ref=e955] [cursor=pointer]:
+              - cell "Bob Charlton" [ref=e956]:
+                - paragraph [ref=e957]: Bob Charlton
+              - cell "Single Interview" [ref=e958]:
+                - generic [ref=e960]: Single Interview
+              - cell "CV Interview" [ref=e961]:
+                - paragraph [ref=e962]: CV Interview
+              - cell "0 ₫" [ref=e963]:
+                - paragraph [ref=e964]: 0 ₫
+              - cell "Accepted" [ref=e965]:
+                - generic [ref=e967]: Accepted
+              - cell "26 Apr 2026, 16:21" [ref=e968]:
+                - paragraph [ref=e969]: 26 Apr 2026, 16:21
+              - cell "View request" [ref=e970]:
+                - button "View request" [ref=e972]:
+                  - img [ref=e973]
+            - row "Bob Charlton Single Interview CV Interview 0 ₫ Accepted 25 Apr 2026, 16:33 View request" [ref=e975] [cursor=pointer]:
+              - cell "Bob Charlton" [ref=e976]:
+                - paragraph [ref=e977]: Bob Charlton
+              - cell "Single Interview" [ref=e978]:
+                - generic [ref=e980]: Single Interview
+              - cell "CV Interview" [ref=e981]:
+                - paragraph [ref=e982]: CV Interview
+              - cell "0 ₫" [ref=e983]:
+                - paragraph [ref=e984]: 0 ₫
+              - cell "Accepted" [ref=e985]:
+                - generic [ref=e987]: Accepted
+              - cell "25 Apr 2026, 16:33" [ref=e988]:
+                - paragraph [ref=e989]: 25 Apr 2026, 16:33
+              - cell "View request" [ref=e990]:
+                - button "View request" [ref=e992]:
+                  - img [ref=e993]
+            - row "Bob Charlton Single Interview CV Interview 0 ₫ Accepted 25 Apr 2026, 10:26 View request" [ref=e995] [cursor=pointer]:
+              - cell "Bob Charlton" [ref=e996]:
+                - paragraph [ref=e997]: Bob Charlton
+              - cell "Single Interview" [ref=e998]:
+                - generic [ref=e1000]: Single Interview
+              - cell "CV Interview" [ref=e1001]:
+                - paragraph [ref=e1002]: CV Interview
+              - cell "0 ₫" [ref=e1003]:
+                - paragraph [ref=e1004]: 0 ₫
+              - cell "Accepted" [ref=e1005]:
+                - generic [ref=e1007]: Accepted
+              - cell "25 Apr 2026, 10:26" [ref=e1008]:
+                - paragraph [ref=e1009]: 25 Apr 2026, 10:26
+              - cell "View request" [ref=e1010]:
+                - button "View request" [ref=e1012]:
+                  - img [ref=e1013]
+            - row "Bob Charlton Single Interview Mock Interview 2,000 ₫ Expired 25 Apr 2026, 10:25 View request" [ref=e1015] [cursor=pointer]:
+              - cell "Bob Charlton" [ref=e1016]:
+                - paragraph [ref=e1017]: Bob Charlton
+              - cell "Single Interview" [ref=e1018]:
+                - generic [ref=e1020]: Single Interview
+              - cell "Mock Interview" [ref=e1021]:
+                - paragraph [ref=e1022]: Mock Interview
+              - cell "2,000 ₫" [ref=e1023]:
+                - paragraph [ref=e1024]: 2,000 ₫
+              - cell "Expired" [ref=e1025]:
+                - generic [ref=e1027]: Expired
+              - cell "25 Apr 2026, 10:25" [ref=e1028]:
+                - paragraph [ref=e1029]: 25 Apr 2026, 10:25
+              - cell "View request" [ref=e1030]:
+                - button "View request" [ref=e1032]:
+                  - img [ref=e1033]
+            - row "Bob Charlton Single Interview CV Interview 0 ₫ Accepted 24 Apr 2026, 08:50 View request" [ref=e1035] [cursor=pointer]:
+              - cell "Bob Charlton" [ref=e1036]:
+                - paragraph [ref=e1037]: Bob Charlton
+              - cell "Single Interview" [ref=e1038]:
+                - generic [ref=e1040]: Single Interview
+              - cell "CV Interview" [ref=e1041]:
+                - paragraph [ref=e1042]: CV Interview
+              - cell "0 ₫" [ref=e1043]:
+                - paragraph [ref=e1044]: 0 ₫
+              - cell "Accepted" [ref=e1045]:
+                - generic [ref=e1047]: Accepted
+              - cell "24 Apr 2026, 08:50" [ref=e1048]:
+                - paragraph [ref=e1049]: 24 Apr 2026, 08:50
+              - cell "View request" [ref=e1050]:
+                - button "View request" [ref=e1052]:
+                  - img [ref=e1053]
+            - row "Bob Charlton Single Interview CV Interview 0 ₫ Accepted 24 Apr 2026, 01:10 View request" [ref=e1055] [cursor=pointer]:
+              - cell "Bob Charlton" [ref=e1056]:
+                - paragraph [ref=e1057]: Bob Charlton
+              - cell "Single Interview" [ref=e1058]:
+                - generic [ref=e1060]: Single Interview
+              - cell "CV Interview" [ref=e1061]:
+                - paragraph [ref=e1062]: CV Interview
+              - cell "0 ₫" [ref=e1063]:
+                - paragraph [ref=e1064]: 0 ₫
+              - cell "Accepted" [ref=e1065]:
+                - generic [ref=e1067]: Accepted
+              - cell "24 Apr 2026, 01:10" [ref=e1068]:
+                - paragraph [ref=e1069]: 24 Apr 2026, 01:10
+              - cell "View request" [ref=e1070]:
+                - button "View request" [ref=e1072]:
+                  - img [ref=e1073]
+            - row "Bob Charlton Single Interview CV Interview 0 ₫ Accepted 23 Apr 2026, 23:55 View request" [ref=e1075] [cursor=pointer]:
+              - cell "Bob Charlton" [ref=e1076]:
+                - paragraph [ref=e1077]: Bob Charlton
+              - cell "Single Interview" [ref=e1078]:
+                - generic [ref=e1080]: Single Interview
+              - cell "CV Interview" [ref=e1081]:
+                - paragraph [ref=e1082]: CV Interview
+              - cell "0 ₫" [ref=e1083]:
+                - paragraph [ref=e1084]: 0 ₫
+              - cell "Accepted" [ref=e1085]:
+                - generic [ref=e1087]: Accepted
+              - cell "23 Apr 2026, 23:55" [ref=e1088]:
+                - paragraph [ref=e1089]: 23 Apr 2026, 23:55
+              - cell "View request" [ref=e1090]:
+                - button "View request" [ref=e1092]:
+                  - img [ref=e1093]
+            - row "Bob Charlton Single Interview CV Interview 0 ₫ Accepted 23 Apr 2026, 23:42 View request" [ref=e1095] [cursor=pointer]:
+              - cell "Bob Charlton" [ref=e1096]:
+                - paragraph [ref=e1097]: Bob Charlton
+              - cell "Single Interview" [ref=e1098]:
+                - generic [ref=e1100]: Single Interview
+              - cell "CV Interview" [ref=e1101]:
+                - paragraph [ref=e1102]: CV Interview
+              - cell "0 ₫" [ref=e1103]:
+                - paragraph [ref=e1104]: 0 ₫
+              - cell "Accepted" [ref=e1105]:
+                - generic [ref=e1107]: Accepted
+              - cell "23 Apr 2026, 23:42" [ref=e1108]:
+                - paragraph [ref=e1109]: 23 Apr 2026, 23:42
+              - cell "View request" [ref=e1110]:
+                - button "View request" [ref=e1112]:
+                  - img [ref=e1113]
+        - navigation "pagination navigation" [ref=e1116]:
+          - list [ref=e1117]:
+            - listitem [ref=e1118]:
+              - button "Go to previous page" [disabled]:
+                - img
+            - listitem [ref=e1119]:
+              - button "page 1" [ref=e1120] [cursor=pointer]: "1"
+            - listitem [ref=e1121]:
+              - button "Go to page 2" [ref=e1122] [cursor=pointer]: "2"
+            - listitem [ref=e1123]:
+              - button "Go to page 3" [ref=e1124] [cursor=pointer]: "3"
+            - listitem [ref=e1125]:
+              - button "Go to page 4" [ref=e1126] [cursor=pointer]: "4"
+            - listitem [ref=e1127]:
+              - button "Go to page 5" [ref=e1128] [cursor=pointer]: "5"
+            - listitem [ref=e1129]:
+              - button "Go to next page" [ref=e1130] [cursor=pointer]:
+                - img [ref=e1131]
+    - contentinfo [ref=e1133]:
+      - paragraph [ref=e1135]: © 2026 Intervu. All rights reserved.
+  - generic:
+    - generic [ref=e1136]:
+      - status [ref=e1141]: Interview booked successfully!
+      - button "x" [ref=e1142] [cursor=pointer]
+    - generic [ref=e1143] [cursor=pointer]:
+      - img [ref=e1145]
+      - generic [ref=e1147]:
+        - paragraph [ref=e1148]: Booking confirmed
+        - paragraph [ref=e1149]: Your interview has been booked successfully.
+      - button "×" [ref=e1150]

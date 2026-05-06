@@ -1,0 +1,64 @@
+- generic [ref=e4]:
+  - generic [ref=e5]:
+    - heading "Welcome back" [level=4] [ref=e9]
+    - generic [ref=e11]:
+      - generic [ref=e13]:
+        - generic: Email
+        - generic [ref=e14]:
+          - textbox "Email" [ref=e15]
+          - group:
+            - generic: Email
+      - generic [ref=e17]:
+        - generic: Password
+        - generic [ref=e18]:
+          - textbox "Password" [ref=e19]
+          - group:
+            - generic: Password
+      - generic [ref=e20]:
+        - paragraph [ref=e22] [cursor=pointer]: Forgot password?
+        - button "Login" [ref=e24] [cursor=pointer]
+        - paragraph [ref=e27]: OR
+        - paragraph [ref=e30]: Loading Google sign-in...
+        - paragraph [ref=e32]: Don't have an account? Sign up
+  - generic [ref=e33]:
+    - generic:
+      - generic:
+        - heading "I n t e r v u" [level=1]:
+          - generic: I
+          - generic: "n"
+          - generic: t
+          - generic: e
+          - generic: r
+          - generic: v
+          - generic: u
+      - generic:
+        - heading "O n l i n e I n t e r v i e w S u p p o r t S y s t e m" [level=2]:
+          - generic: O
+          - generic: "n"
+          - generic: l
+          - generic: i
+          - generic: "n"
+          - generic: e
+          - generic: I
+          - generic: "n"
+          - generic: t
+          - generic: e
+          - generic: r
+          - generic: v
+          - generic: i
+          - generic: e
+          - generic: w
+          - generic: S
+          - generic: u
+          - generic: p
+          - generic: p
+          - generic: o
+          - generic: r
+          - generic: t
+          - generic: S
+          - generic: "y"
+          - generic: s
+          - generic: t
+          - generic: e
+          - generic: m
+      - generic: Created and operated by TheSuperTeam

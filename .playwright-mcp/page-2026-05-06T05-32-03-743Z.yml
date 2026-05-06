@@ -1,0 +1,72 @@
+- generic [ref=e26]:
+  - generic [ref=e27]:
+    - heading "Welcome back" [level=4] [ref=e31]
+    - generic [ref=e33]:
+      - generic [ref=e35]:
+        - generic [ref=e66]: Email
+        - generic [ref=e36]:
+          - textbox "Email" [active] [ref=e37]
+          - group:
+            - generic: Email
+        - paragraph [ref=e67]:
+          - generic [ref=e68]:
+            - img [ref=e69]
+            - text: Email is required
+      - generic [ref=e39]:
+        - generic [ref=e61]: Password
+        - generic [ref=e40]:
+          - textbox "Password" [ref=e41]: alice@example.com123
+          - group:
+            - generic: Password
+      - generic [ref=e42]:
+        - paragraph [ref=e44] [cursor=pointer]: Forgot password?
+        - button "Login" [ref=e46] [cursor=pointer]: Login
+        - paragraph [ref=e49]: OR
+        - iframe [ref=e54]:
+          - button "Tiếp tục sử dụng dịch vụ bằng GoogleMở trong thẻ mới" [ref=f1e3] [cursor=pointer]:
+            - generic [ref=f1e5]:
+              - img [ref=f1e7]
+              - generic [ref=f1e14]: Tiếp tục sử dụng dịch vụ bằng Google
+        - paragraph [ref=e56]: Don't have an account? Sign up
+  - generic [ref=e57]:
+    - generic:
+      - generic:
+        - heading "I n t e r v u" [level=1]:
+          - generic: I
+          - generic: "n"
+          - generic: t
+          - generic: e
+          - generic: r
+          - generic: v
+          - generic: u
+      - generic:
+        - heading "O n l i n e I n t e r v i e w S u p p o r t S y s t e m" [level=2]:
+          - generic: O
+          - generic: "n"
+          - generic: l
+          - generic: i
+          - generic: "n"
+          - generic: e
+          - generic: I
+          - generic: "n"
+          - generic: t
+          - generic: e
+          - generic: r
+          - generic: v
+          - generic: i
+          - generic: e
+          - generic: w
+          - generic: S
+          - generic: u
+          - generic: p
+          - generic: p
+          - generic: o
+          - generic: r
+          - generic: t
+          - generic: S
+          - generic: "y"
+          - generic: s
+          - generic: t
+          - generic: e
+          - generic: m
+      - generic: Created and operated by TheSuperTeam
